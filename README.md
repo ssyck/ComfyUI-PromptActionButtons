@@ -17,7 +17,7 @@ A lightweight, zero-dependency frontend extension for **ComfyUI** that adds a co
 1. Open **ComfyUI Manager** → **Install via Git URL**.
 2. Paste the repository URL:
    ```text
-   https://github.com
+   https://github.com/ssyck/ComfyUI-PromptActionButtons
    ```
 3. Restart ComfyUI and refresh your browser tab (`Ctrl + F5`).
 
@@ -25,7 +25,7 @@ A lightweight, zero-dependency frontend extension for **ComfyUI** that adds a co
 1. Navigate to your `ComfyUI/custom_nodes/` folder and clone the repository:
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com.git
+   git clone https://github.com/ssyck/ComfyUI-PromptActionButtons
    ```
 2. Restart ComfyUI and hard-refresh your browser (`Ctrl + F5`).
 
